@@ -275,6 +275,11 @@ excel-executive-business-intelligence-hub/
     └── 06-insights-actions.png
 ```
 
+## Documentation
+
+- [Documentation guide](docs/README.md) — workbook structure, reproducibility and safe data handling.
+- [Data dictionary](DATA_DICTIONARY.md) — field definitions and data notes.
+
 ## How to Use
 
 1. Download the Excel workbook from the `workbook` directory.
